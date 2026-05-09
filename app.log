@@ -1,0 +1,396 @@
+2026-05-09 09:45:35,446 - INFO -             Egg Sales
+Date                 
+1993-01-01         91
+1993-01-02        124
+1993-01-03        112
+1993-01-04        115
+1993-01-05        107
+2026-05-09 09:45:35,452 - INFO - Egg Sales    int64
+dtype: object
+2026-05-09 09:45:35,452 - INFO - <bound method NDFrame.describe of             Egg Sales
+Date                 
+1993-01-01         91
+1993-01-02        124
+1993-01-03        112
+1993-01-04        115
+1993-01-05        107
+...               ...
+2021-12-27        681
+2021-12-28        664
+2021-12-29        613
+2021-12-30        643
+2021-12-31        599
+
+[10592 rows x 1 columns]>
+2026-05-09 09:46:45,114 - INFO -             Egg Sales
+Date                 
+1993-01-01         91
+1993-01-02        124
+1993-01-03        112
+1993-01-04        115
+1993-01-05        107
+2026-05-09 09:46:45,121 - INFO - Egg Sales    int64
+dtype: object
+2026-05-09 09:46:45,121 - INFO - <bound method NDFrame.describe of             Egg Sales
+Date                 
+1993-01-01         91
+1993-01-02        124
+1993-01-03        112
+1993-01-04        115
+1993-01-05        107
+...               ...
+2021-12-27        681
+2021-12-28        664
+2021-12-29        613
+2021-12-30        643
+2021-12-31        599
+
+[10592 rows x 1 columns]>
+2026-05-09 09:46:45,124 - INFO - Visualization started
+2026-05-09 09:46:45,854 - INFO - Saved plot: outputs/plots\timeseries.png
+2026-05-09 09:46:46,344 - INFO - Saved plot: outputs/plots\rolling_7.png
+2026-05-09 09:46:46,837 - INFO - Saved plot: outputs/plots\rolling_30.png
+2026-05-09 09:46:47,264 - INFO - Saved plot: outputs/plots\distribution.png
+2026-05-09 09:46:47,655 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-05-09 09:46:47,657 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-05-09 09:46:47,874 - INFO - Saved plot: outputs/plots\weekly_boxplot.png
+2026-05-09 09:46:48,368 - INFO - Saved plot: outputs/plots\lag7.png
+2026-05-09 09:46:50,393 - INFO - Saved plot: outputs/plots\acf.png
+2026-05-09 09:46:51,340 - INFO - Saved plot: outputs/plots\pacf.png
+2026-05-09 09:46:51,340 - INFO - Visualization completed
+2026-05-09 09:47:05,752 - INFO -             Egg Sales
+Date                 
+1993-01-01         91
+1993-01-02        124
+1993-01-03        112
+1993-01-04        115
+1993-01-05        107
+2026-05-09 09:47:05,752 - INFO - Egg Sales    int64
+dtype: object
+2026-05-09 09:47:05,752 - INFO - <bound method NDFrame.describe of             Egg Sales
+Date                 
+1993-01-01         91
+1993-01-02        124
+1993-01-03        112
+1993-01-04        115
+1993-01-05        107
+...               ...
+2021-12-27        681
+2021-12-28        664
+2021-12-29        613
+2021-12-30        643
+2021-12-31        599
+
+[10592 rows x 1 columns]>
+2026-05-09 09:47:05,760 - INFO - Training started
+2026-05-09 09:47:08,859 - INFO -                                     SARIMAX Results                                    
+=======================================================================================
+Dep. Variable:                       Egg Sales   No. Observations:                 9592
+Model:             ARIMA(0, 1, 1)x(0, 1, 1, 7)   Log Likelihood              -43412.068
+Date:                         Sat, 09 May 2026   AIC                          86830.136
+Time:                                 09:47:08   BIC                          86851.639
+Sample:                             01-01-1993   HQIC                         86837.430
+                                  - 04-06-2019                                         
+Covariance Type:                           opg                                         
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+ma.L1         -0.8067      0.006   -141.771      0.000      -0.818      -0.796
+ma.S.L7       -0.9988      0.002   -577.180      0.000      -1.002      -0.995
+sigma2       501.1740      6.972     71.884      0.000     487.509     514.839
+===================================================================================
+Ljung-Box (L1) (Q):                   0.02   Jarque-Bera (JB):                22.02
+Prob(Q):                              0.90   Prob(JB):                         0.00
+Heteroskedasticity (H):               1.00   Skew:                            -0.07
+Prob(H) (two-sided):                  0.96   Kurtosis:                         3.18
+===================================================================================
+
+Warnings:
+[1] Covariance matrix calculated using the outer product of gradients (complex-step).
+2026-05-09 09:47:08,889 - INFO - MAE: 38.204361538985744
+2026-05-09 09:47:08,889 - INFO - RMSE: 89.3461131028956
+2026-05-09 09:47:09,836 - INFO - Training completed
+2026-05-09 09:47:37,698 - INFO -             Egg Sales
+Date                 
+1993-01-01         91
+1993-01-02        124
+1993-01-03        112
+1993-01-04        115
+1993-01-05        107
+2026-05-09 09:47:37,702 - INFO - Egg Sales    int64
+dtype: object
+2026-05-09 09:47:37,702 - INFO - <bound method NDFrame.describe of             Egg Sales
+Date                 
+1993-01-01         91
+1993-01-02        124
+1993-01-03        112
+1993-01-04        115
+1993-01-05        107
+...               ...
+2021-12-27        681
+2021-12-28        664
+2021-12-29        613
+2021-12-30        643
+2021-12-31        599
+
+[10592 rows x 1 columns]>
+2026-05-09 09:47:37,707 - INFO - Prediction started
+2026-05-09 09:47:41,271 - INFO - Prediction saved to outputs/future_forecast.csv
+2026-05-09 10:14:54,578 - INFO -             Egg Sales
+Date                 
+1993-01-01         91
+1993-01-02        124
+1993-01-03        112
+1993-01-04        115
+1993-01-05        107
+2026-05-09 10:14:54,582 - INFO - Egg Sales    int64
+dtype: object
+2026-05-09 10:14:54,582 - INFO - <bound method NDFrame.describe of             Egg Sales
+Date                 
+1993-01-01         91
+1993-01-02        124
+1993-01-03        112
+1993-01-04        115
+1993-01-05        107
+...               ...
+2021-12-27        681
+2021-12-28        664
+2021-12-29        613
+2021-12-30        643
+2021-12-31        599
+
+[10592 rows x 1 columns]>
+2026-05-09 10:16:57,424 - INFO -             Egg Sales
+Date                 
+1993-01-01         91
+1993-01-02        124
+1993-01-03        112
+1993-01-04        115
+1993-01-05        107
+2026-05-09 10:16:57,424 - INFO - Egg Sales    int64
+dtype: object
+2026-05-09 10:16:57,432 - INFO - <bound method NDFrame.describe of             Egg Sales
+Date                 
+1993-01-01         91
+1993-01-02        124
+1993-01-03        112
+1993-01-04        115
+1993-01-05        107
+...               ...
+2021-12-27        681
+2021-12-28        664
+2021-12-29        613
+2021-12-30        643
+2021-12-31        599
+
+[10592 rows x 1 columns]>
+2026-05-09 10:17:23,827 - INFO -             Egg Sales
+Date                 
+1993-01-01         91
+1993-01-02        124
+1993-01-03        112
+1993-01-04        115
+1993-01-05        107
+2026-05-09 10:17:23,827 - INFO - Egg Sales    int64
+dtype: object
+2026-05-09 10:17:23,827 - INFO - <bound method NDFrame.describe of             Egg Sales
+Date                 
+1993-01-01         91
+1993-01-02        124
+1993-01-03        112
+1993-01-04        115
+1993-01-05        107
+...               ...
+2021-12-27        681
+2021-12-28        664
+2021-12-29        613
+2021-12-30        643
+2021-12-31        599
+
+[10592 rows x 1 columns]>
+2026-05-09 10:19:06,182 - INFO -             Egg Sales
+Date                 
+1993-01-01         91
+1993-01-02        124
+1993-01-03        112
+1993-01-04        115
+1993-01-05        107
+2026-05-09 10:19:06,187 - INFO - Egg Sales    int64
+dtype: object
+2026-05-09 10:19:06,187 - INFO - <bound method NDFrame.describe of             Egg Sales
+Date                 
+1993-01-01         91
+1993-01-02        124
+1993-01-03        112
+1993-01-04        115
+1993-01-05        107
+...               ...
+2021-12-27        681
+2021-12-28        664
+2021-12-29        613
+2021-12-30        643
+2021-12-31        599
+
+[10592 rows x 1 columns]>
+2026-05-09 16:46:48,067 - INFO -             Egg Sales
+Date                 
+1993-01-01         91
+1993-01-02        124
+1993-01-03        112
+1993-01-04        115
+1993-01-05        107
+2026-05-09 16:46:48,077 - INFO - Egg Sales    int64
+dtype: object
+2026-05-09 16:46:48,077 - INFO - <bound method NDFrame.describe of             Egg Sales
+Date                 
+1993-01-01         91
+1993-01-02        124
+1993-01-03        112
+1993-01-04        115
+1993-01-05        107
+...               ...
+2021-12-27        681
+2021-12-28        664
+2021-12-29        613
+2021-12-30        643
+2021-12-31        599
+
+[10592 rows x 1 columns]>
+2026-05-09 16:47:50,699 - INFO -             Egg Sales
+Date                 
+1993-01-01         91
+1993-01-02        124
+1993-01-03        112
+1993-01-04        115
+1993-01-05        107
+2026-05-09 16:47:50,719 - INFO - Egg Sales    int64
+dtype: object
+2026-05-09 16:47:50,719 - INFO - <bound method NDFrame.describe of             Egg Sales
+Date                 
+1993-01-01         91
+1993-01-02        124
+1993-01-03        112
+1993-01-04        115
+1993-01-05        107
+...               ...
+2021-12-27        681
+2021-12-28        664
+2021-12-29        613
+2021-12-30        643
+2021-12-31        599
+
+[10592 rows x 1 columns]>
+2026-05-09 16:49:19,787 - INFO -             Egg Sales
+Date                 
+1993-01-01         91
+1993-01-02        124
+1993-01-03        112
+1993-01-04        115
+1993-01-05        107
+2026-05-09 16:49:19,787 - INFO - Egg Sales    int64
+dtype: object
+2026-05-09 16:49:19,787 - INFO - <bound method NDFrame.describe of             Egg Sales
+Date                 
+1993-01-01         91
+1993-01-02        124
+1993-01-03        112
+1993-01-04        115
+1993-01-05        107
+...               ...
+2021-12-27        681
+2021-12-28        664
+2021-12-29        613
+2021-12-30        643
+2021-12-31        599
+
+[10592 rows x 1 columns]>
+2026-05-09 16:50:24,772 - INFO - Request: GET http://127.0.0.1:8000/
+2026-05-09 16:50:24,774 - INFO - Response status: 404
+2026-05-09 16:50:31,605 - INFO - Request: GET http://127.0.0.1:8000/docs
+2026-05-09 16:50:31,605 - INFO - Response status: 200
+2026-05-09 16:50:31,734 - INFO - Request: GET http://127.0.0.1:8000/openapi.json
+2026-05-09 16:50:31,750 - INFO - Response status: 200
+2026-05-09 16:50:44,713 - INFO - Request: POST http://127.0.0.1:8000/prediction
+2026-05-09 16:50:44,731 - INFO - Response status: 200
+2026-05-09 16:51:12,943 - INFO - Request: GET http://127.0.0.1:8000/summary
+2026-05-09 16:51:12,975 - INFO - Response status: 200
+2026-05-09 16:53:36,181 - INFO -             Egg Sales
+Date                 
+1993-01-01         91
+1993-01-02        124
+1993-01-03        112
+1993-01-04        115
+1993-01-05        107
+2026-05-09 16:53:36,193 - INFO - Egg Sales    int64
+dtype: object
+2026-05-09 16:53:36,193 - INFO - <bound method NDFrame.describe of             Egg Sales
+Date                 
+1993-01-01         91
+1993-01-02        124
+1993-01-03        112
+1993-01-04        115
+1993-01-05        107
+...               ...
+2021-12-27        681
+2021-12-28        664
+2021-12-29        613
+2021-12-30        643
+2021-12-31        599
+
+[10592 rows x 1 columns]>
+2026-05-09 16:54:08,939 - INFO -             Egg Sales
+Date                 
+1993-01-01         91
+1993-01-02        124
+1993-01-03        112
+1993-01-04        115
+1993-01-05        107
+2026-05-09 16:54:08,939 - INFO - Egg Sales    int64
+dtype: object
+2026-05-09 16:54:08,955 - INFO - <bound method NDFrame.describe of             Egg Sales
+Date                 
+1993-01-01         91
+1993-01-02        124
+1993-01-03        112
+1993-01-04        115
+1993-01-05        107
+...               ...
+2021-12-27        681
+2021-12-28        664
+2021-12-29        613
+2021-12-30        643
+2021-12-31        599
+
+[10592 rows x 1 columns]>
+2026-05-09 16:54:15,062 - INFO - Request: GET http://127.0.0.1:8000/
+2026-05-09 16:54:15,062 - INFO - Response status: 404
+2026-05-09 16:54:21,149 - INFO - Request: GET http://127.0.0.1:8000/docs
+2026-05-09 16:54:21,151 - INFO - Response status: 200
+2026-05-09 16:54:21,272 - INFO - Request: GET http://127.0.0.1:8000/openapi.json
+2026-05-09 16:54:21,285 - INFO - Response status: 200
+2026-05-09 16:54:33,175 - INFO - Request: GET http://127.0.0.1:8000/visual/yearly_line
+2026-05-09 16:54:34,084 - INFO - Response status: 200
+2026-05-09 17:03:11,260 - INFO -             Egg Sales
+Date                 
+1993-01-01         91
+1993-01-02        124
+1993-01-03        112
+1993-01-04        115
+1993-01-05        107
+2026-05-09 17:03:11,262 - INFO - Egg Sales    int64
+dtype: object
+2026-05-09 17:03:11,262 - INFO - <bound method NDFrame.describe of             Egg Sales
+Date                 
+1993-01-01         91
+1993-01-02        124
+1993-01-03        112
+1993-01-04        115
+1993-01-05        107
+...               ...
+2021-12-27        681
+2021-12-28        664
+2021-12-29        613
+2021-12-30        643
+2021-12-31        599
+
+[10592 rows x 1 columns]>
